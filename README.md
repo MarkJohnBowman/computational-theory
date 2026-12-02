@@ -19,6 +19,8 @@ Each problem has markdown explaining what I did and why, with the code and tests
 - **Problem 2:** The bitwise functions SHA-256 uses (Ch, Maj, Σ0, Σ1, σ0 and σ1).
 - **Problem 3:** Generating the 64 round constants from the cube roots of the first 64 primes, and checking them against the standard.
 - **Problem 4:** Padding a message and splitting it into 512-bit blocks of sixteen 32-bit words.
+- **Problem 5:** The SHA-256 compression function: the message schedule, the initial hash value, one round, all 64 rounds, and adding the result to the previous hash value.
+- **Problem 6:** The full `sha256` function, checked against the published digests and `hashlib`, including messages around the block edges.
 
 ## How to run it
 
