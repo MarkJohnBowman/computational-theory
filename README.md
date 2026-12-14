@@ -46,7 +46,7 @@ pip install -r requirements.txt
 jupyter notebook problems.ipynb
 ```
 
-If you don't have Jupyter, run `pip install notebook` first. Then choose Restart Kernel and Run All Cells to run everything. It only takes a few seconds.
+Choose Restart Kernel and Run All Cells to run everything. It only takes a few seconds.
 
 ## Use of AI
 
