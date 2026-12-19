@@ -1,14 +1,14 @@
 # computational-theory
-SHA-256 implemented step-by-step in Python and NumPy, following the FIPS 180-4 Secure Hash Standard directly — Computational Theory assessment, ATU.
+SHA-256 implemented step-by-step in Python and NumPy, following the FIPS 180-4 Secure Hash Standard directly - Computational Theory assessment, ATU.
 
 ## What's here
 
-- `problems.ipynb` — everything lives here: the problems, my notes on how I'm
+- `problems.ipynb` - everything lives here: the problems, my notes on how I'm
   approaching each one, and the code itself
-- `data/` — nothing in here as I didn't need any data files
-- `img/` — same here, I didn't use any image files
-- `AGENTS.md` — conventions for the repo, copied from the module notes
-- `requirements.txt` — packages needed to run the notebook
+- `data/` - nothing in here as I didn't need any data files
+- `img/` - same here, I didn't use any image files
+- `AGENTS.md` - conventions for the repo, copied from the module notes
+- `requirements.txt` - packages needed to run the notebook
 
 ## What's in the notebook
 
