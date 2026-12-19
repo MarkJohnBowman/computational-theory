@@ -50,6 +50,6 @@ Choose Restart Kernel and Run All Cells to run everything. It only takes a few s
 
 ## Use of AI
 
-I used Claude AI for this assessment.
+I used Claude AI for questions and information in this assessment.
 
 https://claude.ai/share/2eea7d17-8614-41c2-b828-a59e1580b2b5
